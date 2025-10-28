@@ -1,0 +1,36 @@
+.altera, .excluir{cursor: pointer;}
+
+/* Mantém rolagem horizontal em telas médias */
+.table-responsive {
+  overflow-x: auto;
+}
+/* Layout de cards no mobile */
+@media (max-width: 768px) {
+  .tabela-livros thead {
+    display: none; /* esconde cabeçalho */
+  }
+
+  .tabela-livros td {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 10px;
+    border: none;
+    border-bottom: 1px solid #333;
+  }
+
+  .tabela-livros td:last-child {
+    border-bottom: none;
+  }
+
+  .tabela-livros td::before {
+    content: attr(data-label);
+    font-weight: bold;
+    color: #9ca3af;
+  }
+
+  .tabela-livros img {
+    width: 60px;
+    height: auto;
+    border-radius: 5px;
+  }
+}
